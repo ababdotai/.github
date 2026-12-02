@@ -28,10 +28,11 @@
 
 ## On the workbench
 
-*Updated November 27, 2026.*
+*Updated December 2, 2026.*
 
 | Logo | Project | What it's for | Recent update |
 | :---: | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/ababdotai/.github/main/profile/assets/seatora.svg" width="48" height="48" alt="Seatora logo" /> | **[Seatora](https://github.com/ababdotai/seatora-releases/tree/main)** | Turn a discussion with AI companions into an interactive webpage readers can explore. | [v0.1.8 · Nov 30](https://github.com/ababdotai/seatora-releases/releases/tag/v0.1.8) · Quote a reply in group chat and open its sources in the side browser. |
 | <img src="https://raw.githubusercontent.com/ababdotai/Laundry/main/screenshots/wash-cycle.gif" width="48" height="48" alt="Laundry logo" /> | **[Laundry](https://github.com/ababdotai/Laundry)** | On-device AI to redact private details before sharing files. | [Nov 25](https://github.com/ababdotai/Laundry/commit/8719e930661c44072926c5312083de688779dbca) · Bilingual review, model onboarding, and output checks. |
 | <img src="https://raw.githubusercontent.com/ababdotai/KeepMicAlive/main/assets/logo.png" width="48" height="48" alt="KeepMicAlive logo" /> | **[KeepMicAlive](https://github.com/ababdotai/KeepMicAlive)** | Keep your mic ready and boost quiet spoken prompts. | [v1.5.1 · Nov 25](https://github.com/ababdotai/KeepMicAlive/releases/tag/v1.5.1) · New name, whisper boost, and AirPods / BlackHole routing fixes. |
 | <img src="https://raw.githubusercontent.com/ababdotai/Kairos/main/public/icons/icon128.png" width="48" height="48" alt="Kairos logo" /> | **[Kairos](https://github.com/ababdotai/Kairos)** | An AI companion for video notes and learning. | [Nov 10](https://github.com/ababdotai/Kairos/commit/6289affa20322f029c39418df7ff5ce05ce0705f) · Course-note drawer improvements and save / replay fixes. |
