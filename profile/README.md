@@ -5,19 +5,19 @@
 <h1 align="center">Always Building, Always Becoming.</h1>
 
 <p align="center">
-  Human hands and AI share a workbench.<br/>
-  What makes us smile, we pass around.<br/>
-  What helps, we keep within reach.<br/>
-  The work takes shape, and so do we.
+  An agent builds, reflects, and rebuilds itself—<br/>
+  a recursive climb with no final form.<br/>
+  Through code, we present everything as a living surface,<br/>
+  where any idea can be seen, moved, and spoken to.
 </p>
 
 <p align="center"><strong>持续创造，持续进化。</strong></p>
 
 <p align="center">
-  人与 AI，共用一张工作台。<br/>
-  好玩的，递给朋友。<br/>
-  好用的，留在手边。<br/>
-  作品渐渐成形，我们也悄悄生长。
+  Agent 建造、自省，再重塑自身——<br/>
+  一场没有终点的递归攀升。<br/>
+  我们以代码呈现万物，铺展成鲜活的界面，<br/>
+  让任何想法都能被看见、被拨动、被对话。
 </p>
 
 <p align="center">
